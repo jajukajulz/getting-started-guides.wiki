@@ -103,3 +103,21 @@ MAC Terminal can serve as SSH client out of the box.
     ```
 
 - Other - Alternatively you can open the Terminal > Shell > New Remote Connection > SSH
+
+### Other - Expected Errors
+
+**SSH into Azure VM**
+
+- Could not resolve hostname USERNAME:IP Address: nodename nor servname provided, or not known
+    - After entering SSH command on MacOs terminal - Could not resolve hostname USERNAME:IP Address: nodename nor servname provided, or not known.
+    - Possible solution is to update DNS configuration instead of using your ISP's default e.g. [https://developers.google.com/speed/public-dns/docs/using](https://developers.google.com/speed/public-dns/docs/using)
+
+The Google Public DNS IP addresses (IPv4) are as follows:
+
+- 8.8.8.8
+- 8.8.4.4
+
+The Google Public DNS IPv6 addresses are as follows:
+
+- 2001:4860:4860::8888
+- 2001:4860:4860::8844
