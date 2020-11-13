@@ -1,7 +1,10 @@
 Welcome to the getting-started-guides wiki!
 
 ##### Table of Contents  
-[Headers](#headers)  
+[Home](#headers)  
+[Home](#headers)  
+[Home](#headers)  
+[Home](#headers)  
 [Emphasis](#emphasis)  
 ...snip...    
 <a name="headers"/>
