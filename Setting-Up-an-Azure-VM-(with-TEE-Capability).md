@@ -45,7 +45,7 @@ Step 2
 - Comand for ssh via terminal
 
     ```jsx
-    $ssh [azureuser@myvm.westus.cloudapp.azure.com](mailto:azureuser@myvm.westus.cloudapp.azure.com)
+    $ssh [azureuser@myvm.westus.cloudapp.azure.com]
     ```
 
 - When a new VM is created on Azure, by-default the Protocol TCP on Port 22 is Disabled. This will not let you SSH into the VM either from Azure’s Cloud Shell or external access from a Mac Terminal or Putty.
