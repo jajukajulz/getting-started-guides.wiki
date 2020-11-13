@@ -7,3 +7,4 @@
 * Self-sovereign identity (SSI)
 * Trusted Execution Environments (TEE)
 * Zero-knowledge Proofs (ZKP)
+* Central Bank Digital Currency (CBDC)
