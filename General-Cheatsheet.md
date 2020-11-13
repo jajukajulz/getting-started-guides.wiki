@@ -1,6 +1,6 @@
 ### General Cheatsheet
 
-Search for files in Ubuntu, use locate package**
+Search for files in Ubuntu, use locate package
 
 - Install locate package:
 
@@ -26,7 +26,8 @@ $sudo updatedb; locate libzmq
 
     ```
     $export PKG_CONFIG_PATH=/usr/lib/pkgconfig
-    ```. 
+    ```
+
 
 
 - Start MySQL in Daemon mode (restarts automatically when computer is started up)
