@@ -9,7 +9,7 @@
 - [https://www.codeproject.com/Articles/682948/Remote-desktop-connection-to-Ubuntu-VM-in-the-Azur](https://www.codeproject.com/Articles/682948/Remote-desktop-connection-to-Ubuntu-VM-in-the-Azur)
 
 # 2. Setting Up TEE on Azure
-Setting Up VM
+Setting Up VM - follow https://github.com/jajukajulz/getting-started-guides/wiki/Setting-Up-an-Azure-VM-(with-TEE-Capability)
 
 ### **Install the SGX driver and SDK**
 
@@ -92,3 +92,46 @@ Setting Up VM
     $./safetrace-app
     ```
  
+### Other - Expected Errors
+
+**SSH into Azure VM**
+
+- Could not resolve hostname USERNAME:IP Address: nodename nor servname provided, or not known
+    - After entering SSH command on MacOs terminal - Could not resolve hostname USERNAME:IP Address: nodename nor servname provided, or not known.
+    - Possible solution is to update DNS configuration instead of using your ISP's default e.g. [https://developers.google.com/speed/public-dns/docs/using](https://developers.google.com/speed/public-dns/docs/using)
+
+The Google Public DNS IP addresses (IPv4) are as follows:
+
+- 8.8.8.8
+- 8.8.4.4
+
+The Google Public DNS IPv6 addresses are as follows:
+
+- 2001:4860:4860::8888
+- 2001:4860:4860::8844
+
+**Errors during compile of safetrace app i.e.** `../safetrace$ make`
+
+Some of the errors that can happen during compile of application i.e. after `/safetrace/make RUST_BACKTRACE=1`
+
+- **error:** failed to run custom build command for `zmq-sys v0.11.0`
+
+    Caused by:
+
+    process didn't exit successfully: `/home/<username>/work/git/covid-self-reporting/enclave/safetrace/app/target/release/build/zmq-sys-51b185798a983857/build-script-main` (exit code: 101)
+
+    -- stderr
+
+    thread 'main' panicked at 'Unable to locate libzmq:
+
+    "pkg-config" "--libs" "--cflags" "libzmq" "libzmq >= 4.1"` did not exit successfully: exit code: 1
+
+    -- stderr
+
+    - Solution:
+
+        ```jsx
+        $sudo apt-get update -y
+        $sudo apt-get install -y libzmq5
+        sudo apt-get install libzmq3-dev
+        ```
