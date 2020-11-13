@@ -6,5 +6,6 @@ Welcome to the getting-started-guides wiki!
 * [Remote Desktop Support for Linux Azure VM](https://github.com/jajukajulz/getting-started-guides/wiki/Remote-Desktop-Support-for-Linux-Azure-VM)  
 * [Setting Up an Azure VM (with TEE Capability)](https://github.com/jajukajulz/getting-started-guides/wiki/Setting-Up-an-Azure-VM-(with-TEE-Capability))  
 * [Setting up SafeTrace on an Intel SGX TEE (Azure VM)](https://github.com/jajukajulz/getting-started-guides/wiki/Setting-up-SafeTrace-on-an-Intel-SGX-TEE-(Azure-VM)) 
+* [Setting up the privacy-preserving IRMA Application](https://github.com/jajukajulz/getting-started-guides/wiki/Setting-Up-I-Reveal-My-Attributes-(IRMA)-Application)
 * [Glossary of Terms](https://github.com/jajukajulz/getting-started-guides/wiki/Glossary)
 
