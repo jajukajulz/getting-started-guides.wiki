@@ -77,7 +77,7 @@ Setting Up VM
     $cd enclave/safetrace
     ```
 
-- Compile the code:
+- Compile the code. You should see a `Succeed` message:
 
     ```jsx
     $make
@@ -85,7 +85,7 @@ Setting Up VM
 
 
 
-- Run the enclave code:
+- Run the enclave code. You should see a message that says `Init Enclave Successfully. Binded to socket...`:
 
     ```jsx
     $cd bin
