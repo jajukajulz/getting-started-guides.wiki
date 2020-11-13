@@ -29,6 +29,7 @@ $sudo updatedb; locate libzmq
     ```
 
 
+**To Start/Stop MySQL** 
 
 - Start MySQL in Daemon mode (restarts automatically when computer is started up)
 
