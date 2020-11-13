@@ -26,7 +26,7 @@ $sudo updatedb; locate libzmq
 
     ```
     $export PKG_CONFIG_PATH=/usr/lib/pkgconfig
-    ```
+    ```. 
 
 
 - Start MySQL in Daemon mode (restarts automatically when computer is started up)
