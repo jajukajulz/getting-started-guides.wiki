@@ -8,3 +8,4 @@
 * Trusted Execution Environments (TEE)
 * Zero-knowledge Proofs (ZKP)
 * Central Bank Digital Currency (CBDC)
+* Multi-Party Computation
