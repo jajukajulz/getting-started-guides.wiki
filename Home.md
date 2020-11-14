@@ -1,4 +1,4 @@
-Welcome to the getting-started-guides wiki!
+Welcome to the getting-started-guides wiki.  This wiki contains guides related to the main themes of my research interests - FinTech, Blockchain and Data Privacy.
 
 ##### Table of Contents  
 * [Home](https://github.com/jajukajulz/getting-started-guides/wiki)  
