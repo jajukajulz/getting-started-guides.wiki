@@ -4,7 +4,7 @@
 * Multi-Party Computation (MPC)
 * Internet of Things (IoT)
 * Personally Identifiable Information (PII)
-* Privacy Enhancing Technologies (PET)
+* Privacy Enhancing Technologies (PET) - Comprehensive concept encompassing all kinds of technologies, frameworks and aspects that support privacy or private data protection features as well as increasing individuals' control over their data. (doi: 10.1109/JIOT.2018.2878658)
 * Open Enclave SDK is an open source SDK targeted at creating a single unified enclaving abstraction for developer to build Trusted Execution Environment (TEEs) based applications. Visit https://openenclave.io/sdk/
 * Role Based Access Control (RBAC)
 * Rust SGX SDK helps developers write Intel SGX applications in Rust programming language. Visit [https://github.com/apache/incubator-teaclave-sgx-sdk](https://github.com/apache/incubator-teaclave-sgx-sdk)
