@@ -1,11 +1,14 @@
-* Rust SGX SDK helps developers write Intel SGX applications in Rust programming language. Visit [https://github.com/apache/incubator-teaclave-sgx-sdk](https://github.com/apache/incubator-teaclave-sgx-sdk)
-* Open Enclave SDK is an open source SDK targeted at creating a single unified enclaving abstraction for developer to build Trusted Execution Environment (TEEs) based applications. Visit https://openenclave.io/sdk/
-* Apache Teaclave (incubating) is an open source universal secure computing platform, making computation on privacy-sensitive data safe and simple. Visit [https://github.com/apache/incubator-teaclave](https://github.com/apache/incubator-teaclave)
-* TrustZone TEE
 * Attribute Based Credentials (ABC)
-* Role Based Access Control (RBAC)
-* Self-sovereign identity (SSI)
-* Trusted Execution Environments (TEE)
-* Zero-knowledge Proofs (ZKP)
+* Apache Teaclave (incubating) is an open source universal secure computing platform, making computation on privacy-sensitive data safe and simple. Visit [https://github.com/apache/incubator-teaclave](https://github.com/apache/incubator-teaclave)
 * Central Bank Digital Currency (CBDC)
 * Multi-Party Computation (MPC)
+* Internet of Things (IoT)
+* Personally Identifiable Information (PII)
+* Privacy Enhancing Technologies (PET)
+* Open Enclave SDK is an open source SDK targeted at creating a single unified enclaving abstraction for developer to build Trusted Execution Environment (TEEs) based applications. Visit https://openenclave.io/sdk/
+* Role Based Access Control (RBAC)
+* Rust SGX SDK helps developers write Intel SGX applications in Rust programming language. Visit [https://github.com/apache/incubator-teaclave-sgx-sdk](https://github.com/apache/incubator-teaclave-sgx-sdk)
+* Self-sovereign Identity (SSI)
+* Trusted Execution Environments (TEE)
+* TrustZone TEE
+* Zero-knowledge Proofs (ZKP)
