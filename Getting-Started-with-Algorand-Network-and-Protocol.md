@@ -5,8 +5,10 @@ Algorand purports to solve the Blockchain trilemma - scalability, decentralizati
 
 ### Algorand Portals
 Algorand Developer Portal - https://developer.algorand.org/
+
 Algorand Community Portal - https://community.algorand.org/
 
 ### Useful Links
 Getting Started (Algorand Developer Portal) - https://developer.algorand.org/docs/build-apps/setup/
+
 Algorand Overview (Algorand Community Portal) - https://community.algorand.org/blog/what-is-algorand-quick-guide-and-overview/
