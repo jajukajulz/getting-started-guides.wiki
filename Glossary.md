@@ -5,7 +5,7 @@
 * Informed Consent (IC)
 * Internet of Things (IoT)
 * Location Based Service (LBS)
-* Multi-Party Computation (MPC) - MPC algorithms distribute computation securely over non-colluding entities to provide the same level of security afforded by a perfectly trustworthy third party.
+* Multi-Party Computation (MPC) - Multi Party Computation is a set of cryptographic methods for a group of parties to jointly compute a function over private inputs. MPC algorithms distribute computation securely over non-colluding entities to provide the same level of security afforded by a perfectly trustworthy third party.
 * Privacy by Design (PbD)
 * Personally Identifiable Information (PII)
 * Privacy Enhancing Technologies (PET) - Comprehensive concept encompassing all kinds of technologies, frameworks and aspects that support privacy or private data protection features as well as increasing individuals' control over their data. (doi: 10.1109/JIOT.2018.2878658)
