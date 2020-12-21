@@ -2,7 +2,7 @@
 
 **Confidential Computing DC-Series VM [Preview]** By Microsoft Azure Compute
 
-Protect your data while its in use by running secure enclaves on v1 DC-series virtual machines
+Protect your data while its in use by running secure enclaves on v1 DC-series virtual machines. 
 
 Step 1 
 
@@ -13,6 +13,8 @@ Step 2
 - Navigate to [https://azuremarketplace.microsoft.com/en-us/marketplace/apps/microsoft-azure-compute.confidentialcompute?tab=Overview](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/microsoft-azure-compute.confidentialcompute?tab=Overview)
 - Select Get it Now. This will redirect you to Azure Portal
 - Azure Confidential Computing (Virtual Machine) - **Ensure that your business-critical data is secured while in use, by leveraging Azure’s leading confidential infrastructure, tools, and SDK.**Take security to the next level and protect data while it's processed in the cloud by using secure enclaves. These enclaves are used to fully encrypt your data, and take Microsoft out of the Trusted Computing Base (TCB). This template will allow you to deploy the newest family of virtual machines that enable confidential computing features. With just a few configurations and a single-click deployment, you can build secure enclave-based applications to run inside of the virtual machine to protect your data and code, end-to-end. The DCsV2-Series Virtual Machines are backed by the latest generation of Intel Xeon processors with Intel SGX technology. It is recommended that you deploy DCsv2 VMs for a greater selection of VM sizes, higher EPC (Enclave Page Cache), and a higher level of support.
+
+Also, depending on the application you wish to run in the TEE, you may need to rather deploy a Linux VM instead of a Windows VM e.g. for running Enigma's SafeTrace application, a Linux VM is the preferred option.
 
 ## Remote Login Configuration
 
