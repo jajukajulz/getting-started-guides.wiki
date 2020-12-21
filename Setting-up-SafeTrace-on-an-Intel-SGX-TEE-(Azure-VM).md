@@ -7,7 +7,7 @@
 - [https://azuremarketplace.microsoft.com/en-us/marketplace/apps/microsoft-azure-compute.confidentialcompute?tab=Overview](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/microsoft-azure-compute.confidentialcompute?tab=Overview)
 - Can run on Azure or IBM Cloud
 - [https://www.codeproject.com/Articles/682948/Remote-desktop-connection-to-Ubuntu-VM-in-the-Azur](https://www.codeproject.com/Articles/682948/Remote-desktop-connection-to-Ubuntu-VM-in-the-Azur)
-- Rust SGX SDK provides the ability to write Intel SGX applications in Rust Programming Language i.e. Secure SGX Enclave Development [https://github.com/apache/incubator-teaclave-sgx-sdk](https://github.com/apache/incubator-teaclave-sgx-sdk). You can use JSON RPC server for external applications to communicate with the enclave.
+- Rust SGX SDK provides the ability to write Intel SGX applications in Rust Programming Language i.e. Secure SGX Enclave Development [https://github.com/apache/incubator-teaclave-sgx-sdk](https://github.com/apache/incubator-teaclave-sgx-sdk). You can use a JSON RPC server to route JSON requests from an external client to the enclave and for sending back responses from the enclave to the external client (The responses include e.g. the TEE's public key). The private key for the TEE's private key is unknown to all entities.
 
 # 2. Setting Up TEE on Azure
 Setting Up VM - follow https://github.com/jajukajulz/getting-started-guides/wiki/Setting-Up-an-Azure-VM-(with-TEE-Capability)
