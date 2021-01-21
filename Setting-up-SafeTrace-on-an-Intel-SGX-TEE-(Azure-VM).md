@@ -13,10 +13,10 @@
 
 The private key for the TEE's enclave is unknown to all entities and often, the responses from the enclave include the TEE's public key.
 
-Useful SGX Blog - http://www.sgx101.com/portfolio/enclave_lifecycle/
+- Useful SGX Blog - http://www.sgx101.com/portfolio/enclave_lifecycle/
 ![Illustration of a Trusted Execution Environment from http://www.sgx101.com/portfolio/enclave_lifecycle/](https://github.com/jajukajulz/getting-started-guides/blob/main/img/enclave-development-part-7-fig-1.png)
 
-Intel® Software Guard Extensions (Intel® SGX) Web-Based Training
+- Intel® Software Guard Extensions (Intel® SGX) Web-Based Training
 https://software.intel.com/content/www/us/en/develop/articles/intel-sgx-web-based-training.html
 
 # 2. Setting Up TEE on Azure
