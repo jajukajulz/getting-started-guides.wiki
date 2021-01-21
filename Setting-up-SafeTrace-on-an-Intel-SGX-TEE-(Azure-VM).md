@@ -8,7 +8,16 @@
 - Can run on Azure or IBM Cloud
 - [https://www.codeproject.com/Articles/682948/Remote-desktop-connection-to-Ubuntu-VM-in-the-Azur](https://www.codeproject.com/Articles/682948/Remote-desktop-connection-to-Ubuntu-VM-in-the-Azur)
 - Rust SGX SDK provides the ability to write Intel SGX applications in Rust Programming Language i.e. Secure SGX Enclave Development [https://github.com/apache/incubator-teaclave-sgx-sdk](https://github.com/apache/incubator-teaclave-sgx-sdk). 
-- The general workflow involves a client (e.g.a Node.js client) that submits requests to an SGX enclave via a JSON-RPC server, enclave performs secure computation (or stores encrypted data) and returns a response via the JSON-RPC server to the client. The private key for the TEE's enclave is unknown to all entities and often, the responses from the enclave include the TEE's public key.
+- The general workflow involves a client (e.g. a Node.js client) that submits requests to an SGX enclave via a JSON-RPC server, enclave performs secure computation (or stores encrypted data) and returns a response via the JSON-RPC server to the client. 
+![Safe trace CLI demo from https://www.youtube.com/watch?v=cyOuAMCQRlw&feature=youtu.be](https://github.com/jajukajulz/getting-started-guides/blob/main/img/safe-trace.png)
+
+The private key for the TEE's enclave is unknown to all entities and often, the responses from the enclave include the TEE's public key.
+
+Useful SGX Blog - http://www.sgx101.com/portfolio/enclave_lifecycle/
+![Illustration of a Trusted Execution Environment from http://www.sgx101.com/portfolio/enclave_lifecycle/](https://github.com/jajukajulz/getting-started-guides/blob/main/img/enclave-development-part-7-fig-1.png)
+
+Intel® Software Guard Extensions (Intel® SGX) Web-Based Training
+https://software.intel.com/content/www/us/en/develop/articles/intel-sgx-web-based-training.html
 
 # 2. Setting Up TEE on Azure
 Setting Up VM - follow https://github.com/jajukajulz/getting-started-guides/wiki/Setting-Up-an-Azure-VM-(with-TEE-Capability)
