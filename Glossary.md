@@ -3,6 +3,7 @@
 * Central Bank Digital Currency (CBDC)
 * General Data Protection Regulation (GDPR)
 * Informed Consent (IC)
+* Independent and Identically Distributed (IID) - In probability theory and statistics, a collection of random variables is independent and identically distributed if each random variable has the same probability distribution as the others and all are mutually independent. 
 * Internet of Things (IoT)
 * Location Based Service (LBS)
 * Multi-Party Computation (MPC) - Multi Party Computation is a set of cryptographic methods for a group of parties to jointly compute a function over private inputs. MPC algorithms distribute computation securely over non-colluding entities to provide the same level of security afforded by a perfectly trustworthy third party.
