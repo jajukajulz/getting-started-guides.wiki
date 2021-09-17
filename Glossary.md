@@ -17,3 +17,5 @@
 * Trusted Execution Environments (TEE)
 * TrustZone TEE
 * Zero-knowledge Proofs (ZKP)
+* Secret sharing
+* Data-oblivious algorithms - Algorithms that guarantee that information isn’t leaked by the algorithm operations themselves (i.e. most existing MPC protocols focus on hiding the data in a computation, rather than the operations e.g. whether the number of times a loop runs is dependant on the amount of data - a shorter execution leaks that less data available or less data that satisfies an underlying condition).
